@@ -6,6 +6,12 @@
 
 A zero-config web app that helps students plan budget-friendly meals from whatever's already in the fridge. No sign-up, no API keys, no backend — runs entirely in the browser.
 
+## Screenshots
+
+![FridgeChef recipes view](docs/assets/fridge-chef-recipes.png)
+
+![FridgeChef weekly meal plan](docs/assets/fridge-chef-weekly-plan.png)
+
 ## ✨ Features
 
 - 🥕 **Ingredient-aware recipe matching** — enter what you have, get ranked recipes by ingredient overlap, dietary fit, budget and time
