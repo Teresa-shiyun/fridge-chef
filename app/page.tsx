@@ -219,9 +219,9 @@ export default function HomePage() {
       )}
 
       <footer className="mt-16 border-t border-slate-200 pt-6 text-center text-xs text-slate-400">
-        FridgeChef · Built with Next.js, TypeScript & Tailwind ·{" "}
+        FridgeChef · Built by Shiyun Ni with Next.js, TypeScript & Tailwind ·{" "}
         <a
-          href="https://github.com"
+          href="https://github.com/Teresa-shiyun/fridge-chef"
           target="_blank"
           rel="noreferrer"
           className="text-slate-500 hover:text-slate-700"

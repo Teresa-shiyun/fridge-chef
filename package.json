@@ -1,6 +1,7 @@
 {
   "name": "fridge-chef",
   "version": "0.1.0",
+  "author": "Shiyun Ni",
   "private": true,
   "description": "Student Budget Meal Planner — turn fridge ingredients into recipes, shopping lists, and weekly meal plans.",
   "scripts": {
